@@ -2,6 +2,8 @@
 
 A interactive web application for visualizing massive H3 geospatial data on Databricks using Leaflet maps. This application demostrates the speed of exploring and visualizing any table in your Databricks workspace, which has an H3 index column. The responsiveness of the app is due using dynamic zoom levels determine the H3 resolution and refreshing the map to filter on the viewport to only pull and visualize relevant data.
 
+This application was built in support of this Databricks Community Blog Post: [Scaling Geospatial Analytics: Efficient Visualization of Massive Spatial Datasets](https://community.databricks.com/t5/technical-blog/customer-blog-scaling-geospatial-analytics-efficient/ba-p/131234)
+
 ![Scaling Geospatial Analytics Demo](images/scaling_geospatial_analytics_blog.gif)
 
 ## 🌟 Features
