@@ -1,0 +1,16 @@
+resources:
+  apps:
+    geospatial_h3_viz_app:
+      name: "geospatial-h3-viz-app"
+      source_code_path: ../app
+      description: "A leaflet app for visualizing massive h3 geospatial data on Databricks."
+      budget_policy_id: "${var.budget_policy_id}"
+      resources:
+        - name: "sql-warehouse"
+          description: "A SQL warehouse for app to be able to work with"
+          sql_warehouse:
+            id: "${var.sql_warehouse_id}"
+            permission: "CAN_USE"
+      user_api_scopes:
+        - sql
+
